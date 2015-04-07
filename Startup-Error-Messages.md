@@ -2,7 +2,8 @@ Error messages at start up can be a bit cryptic, so here is the start of a list 
 
 If you get the following error on Linux (Debian Jessie in my case):
 
-`WARNING: Could not instantiate sidebar Browser: 
+```
+WARNING: Could not instantiate sidebar Browser: 
 org.eclipse.swt.SWTError: No more handles [Unknown Mozilla path (MOZILLA_FIVE_HOME not set)]
 	at org.eclipse.swt.SWT.error(Unknown Source)
 	at org.eclipse.swt.browser.Mozilla.initMozilla(Unknown Source)
@@ -23,10 +24,13 @@ Caused by: org.eclipse.swt.SWTError: No more handles [Unknown Mozilla path (MOZI
 	at org.eclipse.swt.browser.Mozilla.create(Unknown Source)
 	at org.eclipse.swt.browser.Browser.<init>(Unknown Source)
 	at coral.CoralHeadServable.init(CoralHeadServable.java:95)
-	... 2 more`
+	... 2 more
+```
 
 It looks like libwebkitgtk-1.0-0 is to blame
 
-`sudo apt-get install libwebkitgtk-1.0-0`
+```
+sudo apt-get install libwebkitgtk-1.0-0
+```
 
-solved the problem for me.
+solved the problem for me (from: [https://groups.google.com/forum/#!topic/xmind/5SjPTy0MmEo]).
