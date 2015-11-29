@@ -1,6 +1,3 @@
-# WARNING: This information is outdated, please wait for an update
-
-
 # Getting started with CORAL #
 
 Please see http://ideas.repec.org/p/qut/qubewp/wp016.html for more background on this project.
@@ -43,7 +40,7 @@ Download the example project ([examplePG.zip](https://dl.dropboxusercontent.com/
 
 ### STEP 3: Run the example ###
 
-To get a feeling for how the program operates, start the example project. Depending on your operating system you will have to either doubleclick coral-dep.jat (Windows, Linux), or startPG.command (OSX, note that you might need to change the permission first).
+To get a feeling for how the program operates, start the example project. Depending on your operating system you will have to either doubleclick coral-dep.jar (Windows, Linux), or start.command (OSX, note that you might need to change the permission first to make this file runnable).
 
 If you get an error "'java.exe' is not recognized as an internal or external command" you might need to check you java installation.
 
